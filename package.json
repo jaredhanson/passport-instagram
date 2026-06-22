@@ -5,10 +5,10 @@
   "keywords": ["passport", "instagram", "auth", "authn", "authentication", "identity"],
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/passport-instagram.git"
+    "url": "git+https://github.com/jaredhanson/passport-instagram.git"
   },
   "bugs": {
-    "url": "http://github.com/jaredhanson/passport-instagram/issues"
+    "url": "https://github.com/jaredhanson/passport-instagram/issues"
   },
   "author": {
     "name": "Jared Hanson",
